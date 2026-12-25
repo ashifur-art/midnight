@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>MIDNIGHT: A New Year Experience</title>
+<style>
+*{box-sizing:border-box;margin:0}body{overflow:hidden;background:#070a22;color:#f4eefc;font:14px Georgia,serif}canvas{display:block;position:fixed;inset:0}
+header{position:fixed;top:calc(16px + env(safe-area-inset-top));left:18px;letter-spacing:.35em;font-size:22px;pointer-events:none}header small{display:block;letter-spacing:.05em;font-size:12px}
+button,.b{font:inherit;color:inherit;background:#14153acc;border:1px solid #b9a8ff66;border-radius:30px;padding:10px 14px;min-height:42px;cursor:pointer}
+nav{position:fixed;right:12px;top:calc(14px + env(safe-area-inset-top));display:flex;gap:8px}
+#panel{position:fixed;right:12px;top:calc(68px + env(safe-area-inset-top));width:min(260px,calc(100vw - 24px));padding:14px;border-radius:14px;background:#12133aee;display:grid;gap:10px}#panel[hidden]{display:none}
+label{display:grid;gap:4px}input,select{width:100%;accent-color:#ff9bd0}select{color:#000}
+#enter{position:fixed;left:50%;bottom:calc(9vh + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap;padding:15px 30px;font-size:17px;box-shadow:0 0 24px #a78bfa88}
+.sr{position:absolute;left:-999px}@media(max-width:600px){header{top:calc(72px + env(safe-area-inset-top));font-size:17px}}
+</style></head><body>
+<header>✦ MIDNIGHT<small>A New Year Experience</small></header>
+<nav><button id="mute">Music: on</button><button id="gear" aria-expanded="false">Settings</button><button id="full">Fullscreen</button></nav>
+<div id="panel" hidden>
+<label>Graphics<select id="quality"><option value="high">High quality</option><option value="balanced">Balanced</option><option value="low">Performance</option></select></label>
+<label>Music volume<input id="mvol" type="range" min="0" max="1" step=".01" value=".6"></label>
+<label>Effects volume<input id="svol" type="range" min="0" max="1" step=".01" value=".5"></label>
+<div>Track: <span id="track">Midnight Theme (synth)</span></div>
+<button id="play">Pause music</button>
+<label class="b">Upload music<input id="file" type="file" accept="audio/*"></label>
+<button id="reset">Reset to default music</button>
+<button id="finale">Start Grand Finale</button></div>
+<button id="enter">❄ Enter the Celebration</button>
+<p class="sr" aria-live="polite" id="live"></p>
+<script type="module" src="/src/main.js"></script></body></html>
